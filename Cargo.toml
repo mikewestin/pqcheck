@@ -1,0 +1,13 @@
+[package]
+name = "pqcheck"
+version = "0.1.0"
+edition = "2024"
+description = "Passive post-quantum and domain security check: DNS, email, TLS"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/mikewestin/pqcheck"
+keywords = ["security", "post-quantum", "dns", "tls", "cli"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+hickory-resolver = "0.26.4"
+tokio = { version = "1.54.1", features = ["full"] }
