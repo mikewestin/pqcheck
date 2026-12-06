@@ -9,5 +9,5 @@ keywords = ["security", "post-quantum", "dns", "tls", "cli"]
 categories = ["command-line-utilities"]
 
 [dependencies]
-hickory-resolver = "0.26.4"
+hickory-resolver = { version = "0.26.4", features = ["https-ring", "webpki-roots"] }
 tokio = { version = "1.54.1", features = ["full"] }
